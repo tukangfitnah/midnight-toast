@@ -8,6 +8,7 @@ The program writes one short toast recipe to /output/entry.txt:
 one slice of bread plus at most four ordinary pantry ingredients,
 with fast steps a first-time cook can follow. Deterministic, no
 network, no randomness: the same bytes on every run.
+Written for the quiet hour: quick, warm, and gone before the kettle boils.
 """
 
 import os
